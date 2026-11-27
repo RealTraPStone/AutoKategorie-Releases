@@ -1,10 +1,10 @@
-# 🎮 AutoKategorie für Twitch & Streamer.bot
+# 🎮 Auto Kategorie für Twitch & Streamer.bot
 
-![AutoKategorie für Twitch und Streamer.bot](assets/autokategorie-banner.svg)
+![Auto Kategorie für Twitch und Streamer.bot](assets/autokategorie-banner.svg)
 
-AutoKategorie läuft unter Windows im Hintergrund und erkennt das Spiel, das du gerade im Vordergrund hast. Wenn du auf Twitch live bist, setzt es über **Streamer.bot** automatisch die passende Kategorie.
+Auto Kategorie läuft unter Windows im Hintergrund und erkennt das Spiel, das du gerade im Vordergrund hast. Wenn du auf Twitch live bist, setzt es über **Streamer.bot** automatisch die passende Kategorie.
 
-**🔌 Voraussetzung:** AutoKategorie benötigt Streamer.bot mit verbundenem Twitch-Konto. [Streamer.bot offiziell herunterladen](https://streamer.bot/downloads)
+**🔌 Voraussetzung:** Auto Kategorie benötigt Streamer.bot mit verbundenem Twitch-Konto. [Streamer.bot offiziell herunterladen](https://streamer.bot/downloads)
 
 **[⬇️ Neueste Version herunterladen](https://github.com/RealTraPStone/AutoKategorie-Releases/releases/latest)**  
 Lade unter **Assets** das ZIP herunter. Es enthält das fertige Programm, die Anleitung und die vier C#-Codes zum Einfügen in Streamer.bot.
@@ -22,11 +22,11 @@ Lade unter **Assets** das ZIP herunter. Es enthält das fertige Programm, die An
 
 1. ZIP vollständig entpacken und **BITTE-ZUERST-LESEN.txt** öffnen.
 2. Twitch in Streamer.bot verbinden und die vier mitgelieferten Actions nach Anleitung einrichten.
-3. **AutoKategorie.exe** starten, die Streamer.bot-Verbindung eintragen und die eigenen Spiele unter **Spiele verwalten** hinzufügen.
+3. **Auto Kategorie.exe** starten, die Streamer.bot-Verbindung eintragen und die eigenen Spiele unter **Spiele verwalten** hinzufügen.
 
 | Setup | Verbindung |
 | --- | --- |
-| 🖥️ **Ein PC** | AutoKategorie und Streamer.bot laufen auf demselben PC. Standardadresse bei Port 8080 ist `ws://127.0.0.1:8080/`. |
-| 🖥️🖥️ **Zwei PCs** | AutoKategorie läuft auf dem Gaming-PC. Trage die LAN-Adresse und den WebSocket-Port des Streaming-PCs ein, auf dem Streamer.bot läuft. |
+| 🖥️ **Ein PC** | Auto Kategorie und Streamer.bot laufen auf demselben PC. Standardadresse bei Port 8080 ist `ws://127.0.0.1:8080/`. |
+| 🖥️🖥️ **Zwei PCs** | Auto Kategorie läuft auf dem Gaming-PC. Trage die LAN-Adresse und den WebSocket-Port des Streaming-PCs ein, auf dem Streamer.bot läuft. |
 
 Für automatische Updates müssen `AutoKategorie-Update.ps1` und `AutoKategorie.release-id` neben der EXE liegen. Bei einem manuellen Update bleibt deine `einstellungen.json` im bisherigen Programmordner.
