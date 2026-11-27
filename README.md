@@ -2,6 +2,8 @@
 
 AutoKategorie läuft unter Windows im Hintergrund und erkennt das Spiel, das du gerade im Vordergrund hast. Wenn du auf Twitch live bist, setzt es über **Streamer.bot** automatisch die passende Kategorie.
 
+**🔌 Voraussetzung:** AutoKategorie benötigt Streamer.bot mit verbundenem Twitch-Konto. [Streamer.bot offiziell herunterladen](https://streamer.bot/downloads)
+
 **[⬇️ Neueste Version herunterladen](https://github.com/RealTraPStone/AutoKategorie-Releases/releases/latest)**  
 Lade unter **Assets** das ZIP herunter. Es enthält das fertige Programm, die Anleitung und die vier C#-Codes zum Einfügen in Streamer.bot.
 
