@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
-<title id="title">AutoKategorie für Twitch und Streamer.bot</title>
+<title id="title">Auto Kategorie für Twitch und Streamer.bot</title>
 <defs><linearGradient id="bg"><stop stop-color="#141129"/><stop offset="1" stop-color="#281854"/></linearGradient></defs>
 <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
 <circle cx="1020" cy="174" r="125" fill="none" stroke="#453470" stroke-width="2"/>
@@ -12,6 +12,6 @@
 <circle cx="78" cy="64" r="3" fill="#7146cf"/><circle cx="87" cy="64" r="3" fill="#7146cf"/>
 </g>
 <text x="76" y="112" fill="#c5b4fa" font-family="Segoe UI, sans-serif" font-size="23" font-weight="600" letter-spacing="3">TWITCH  /  STREAMER.BOT</text>
-<text x="72" y="207" fill="#fff" font-family="Segoe UI, sans-serif" font-size="84" font-weight="700">AutoKategorie</text>
+<text x="72" y="207" fill="#fff" font-family="Segoe UI, sans-serif" font-size="84" font-weight="700">Auto Kategorie</text>
 <text x="76" y="265" fill="#ddd2ff" font-family="Segoe UI, sans-serif" font-size="30">Spiel wechseln. Twitch-Kategorie automatisch setzen.</text>
 </svg>
