@@ -20,6 +20,8 @@ Lade unter **Assets** das ZIP herunter. Es enthält das fertige Programm, die An
 
 ## ⚙️ Einrichtung
 
+Ab Version 1.17.0 heißt die EXE im ZIP `Auto-Kategorie.exe`. Ältere Installationen erhalten automatische Updates weiterhin unter ihrem bisherigen Dateinamen. Für die Umbenennung das ZIP verwenden und die eigene `einstellungen.json` behalten.
+
 1. ZIP vollständig entpacken und **BITTE-ZUERST-LESEN.txt** öffnen.
 2. Twitch in Streamer.bot verbinden und die vier mitgelieferten Actions nach Anleitung einrichten.
 3. **Auto Kategorie.exe** starten, die Streamer.bot-Verbindung eintragen und die eigenen Spiele unter **Spiele verwalten** hinzufügen.
