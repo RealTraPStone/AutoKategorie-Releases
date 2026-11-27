@@ -1,5 +1,7 @@
 # 🎮 AutoKategorie für Twitch & Streamer.bot
 
+![AutoKategorie für Twitch und Streamer.bot](assets/autokategorie-banner.svg)
+
 AutoKategorie läuft unter Windows im Hintergrund und erkennt das Spiel, das du gerade im Vordergrund hast. Wenn du auf Twitch live bist, setzt es über **Streamer.bot** automatisch die passende Kategorie.
 
 **🔌 Voraussetzung:** AutoKategorie benötigt Streamer.bot mit verbundenem Twitch-Konto. [Streamer.bot offiziell herunterladen](https://streamer.bot/downloads)
